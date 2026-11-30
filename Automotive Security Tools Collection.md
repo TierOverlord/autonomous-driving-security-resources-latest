@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/29BBTvbzepmU838JM">
+  <a href="https://share.google/z2tqTiqKUx5YGPTS3">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=F472B6" alt="Open the Guide" />
   </a>
 </div>
@@ -187,7 +187,7 @@ Build the test pipeline.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/29BBTvbzepmU838JM">
+  <a href="https://share.google/z2tqTiqKUx5YGPTS3">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=F472B6" alt="Start the Guide" />
   </a>
 </div>
@@ -308,7 +308,7 @@ Optional — bench testing helps.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/29BBTvbzepmU838JM">
+  <a href="https://share.google/z2tqTiqKUx5YGPTS3">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=F472B6" alt="Open the Guide" />
   </a>
 </div>
